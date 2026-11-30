@@ -11,3 +11,22 @@ categories:
       - bug
   - title: 'Other changes'
 change-template: '- $TITLE (#$NUMBER)'
+template: |
+  ## What's Changed
+
+  $CHANGES
+version-resolver:
+  major:
+    labels:
+      - major
+  minor:
+    labels:
+      - minor
+      - feature
+      - enhancement
+  patch:
+    labels:
+      - patch
+      - fix
+      - bug
+  default: patch
